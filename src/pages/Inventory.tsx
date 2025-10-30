@@ -57,7 +57,7 @@ const Inventory = () => {
   const [editItem, setEditItem] = useState<InventoryItem | null>(null);
   const { toast } = useToast();
 
-  const categories = ["Electronics", "Clothing", "Food", "Books", "Other"];
+  const categories = ["Sunflower oil", "Mustered oil", "Sesame oil", "Vanaspati ghee", "Soya bean oil"];
 
   useEffect(() => {
     const fetchInventory = async () => {
